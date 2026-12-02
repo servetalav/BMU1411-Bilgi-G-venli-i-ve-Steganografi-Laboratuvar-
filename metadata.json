@@ -1,0 +1,6 @@
+{
+  "name": "BMU1411 Bilgi Güvenliği ve Steganografi Laboratuvarı",
+  "description": "BMU1411 Kriptoloji ve Bilgi Güvenliği Hafta 1 Uygulama Föyü: Güvenlik özellikleri, Equifax vaka analizi, risk matrisi ve etkileşimli LSB steganografi laboratuvarı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
